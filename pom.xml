@@ -73,7 +73,7 @@
       <groupId>org.xwiki.contrib</groupId>
       <artifactId>macro-kanban</artifactId>
       <type>xar</type>
-      <version>1.2.3</version>
+      <version>1.4.6</version>
       <scope>runtime</scope>
     </dependency>
   </dependencies>
